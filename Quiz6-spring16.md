@@ -1,0 +1,1 @@
+List three things from lecture or lab that you feel you do not fully understand.
